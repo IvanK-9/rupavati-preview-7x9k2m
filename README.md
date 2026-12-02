@@ -1,95 +1,52 @@
-# «Пища с любовью» • Рупавати (Food with Love)
+# Food with Love • Editorial Web Showcase for Rupavati
 
-> **Скоростной лендинг-экосистема для кулинарной книги и проектов Рупавати (Юлии)**  
-> Разработано на базе чистого, ультра-быстрого стека (HTML5 + CSS3 + Vanilla JS) без тяжелых зависимостей и сборщиков.
+> **Status:** Staging Preview (`Pre-launch`)  
+> **Live Demo:** https://ivank-9.github.io/rupavati-preview-7x9k2m/
 
----
-
-## 🌟 Особенности реализации
-
-1. **Мгновенная скорость загрузки:**
-   - Нет тяжелых фреймворков и лишних скриптов.
-   - Оптимизированные изображения из оригинальной книги (Canva PDF).
-   - Google Fonts (`Cormorant Garamond` для благородного книжного стиля + `Plus Jakarta Sans` для удобства чтения).
-   
-2. **Интерактивные возможности:**
-   - **Интерактивный тест на 3 Доши (Ayurveda Quiz):** определяет ведущую конституцию (Вата, Питта, Капха) и сразу рекомендует блюда из книги со страницами.
-   - **Модальный просмотр книги (Look Inside):** интерактивная галерея реальных разворотов высокого разрешения (каша, дал, кутабы, манго-карри, чизкейк, наполеон).
-   - **Фильтрация рецептов:** завтраки, супы, основные блюда, десерты.
-   - **Двуязычность (RU / EN):** мгновенное переключение языка в один клик.
-   - **Модули будущей экосистемы (заглушки с листом ожидания):** закрытый клуб по подписке, видео-курсы по специям, выездные ретриты, индивидуальные консультации.
-   - **Синергия с Telegram-каналом:** стилизованный блок с живым чатом и отзывами, привлекающий аудиторию в канал Рупавати.
+A fast editorial web showcase built for cookbook author and Ayurvedic practitioner Rupavati. The project translates the warmth of an illustrated culinary book into a calm digital experience focused on reader trust and effortless navigation across devices.
 
 ---
 
-## 📁 Структура проекта
+## Product & Engineering Highlights
 
-```
-G:\11 Rupavati site\
-│
-├── index.html                  # Главная страница (разметка, семантика, блоки)
-├── start_preview.bat           # Файл быстрого запуска локального сервера в 1 клик
-├── README.md                   # Руководство разработчика и инструкция по запуску
-│
-├── assets\
-│   ├── style.css               # Все стили, цветовая палитра (шалфей, шафран, лен), адаптив
-│   ├── script.js              # Интерактивность (тест, фильтры, модалки, RU/EN)
-│   └── images\                 # Фотографии высокого качества, извлеченные из PDF
-│       ├── book_cover.jpg      # Обложка книги
-│       ├── author_rupavati.jpg # Фото автора (Рупавати)
-│       ├── dish_page_20.jpg    # Пшённая каша
-│       ├── dish_page_50.jpg    # Салат «Огурчики»
-│       ├── dish_page_70.jpg    # Суп Дал
-│       ├── dish_page_73.jpg    # Крем-суп из брокколи
-│       ├── dish_page_80.jpg    # Кутабы с сыром и зеленью
-│       ├── dish_page_93.jpg    # Нежное Манго-Карри
-│       ├── dish_page_100.jpg   # Чизкейк с черносливом
-│       └── dish_page_101.jpg   # Праздничный торт «Наполеон»
-│
-└── PDF исходники\
-    ├── Пища с любовью от Рупавати.pdf
-    ├── Food_with_Love_English_Edition.pdf (1).pdf
-    └── Food_with_Love_English_Edition.pdf.pdf
+- **Zero-Dependency Vanilla Stack:** Built with semantic HTML5, modular CSS3, and Vanilla JavaScript without frameworks or build tools. Loads quickly and runs cleanly on any static host.
+- **Interactive Storytelling:**
+  - 3D hardcover book preview and an interactive high-resolution spread gallery (*Look Inside*).
+  - Flip-card author portrait revealing studio backstage photography.
+  - 3-step *Ayurvedic Dosha Quiz* with keyboard shortcuts (`1/2/3`, `Enter`, arrow keys) and tailored dish recommendations from the book.
+- **International Readiness:** Instant client-side switching across three languages (`RU`, `EN`, `UKR`), responsive layouts for desktop, tablet, and mobile, plus protected payment details for Europe and Ukraine.
+- **Craft & Accessibility:** Custom inline SVG iconography, high-contrast warm palette tuned for readability, scraper-resistant contact masking, and `noindex` staging isolation ahead of custom domain launch.
+
+---
+
+## Repository Architecture (Agent & Developer Guide)
+
+```text
+├── index.html          # Semantic layout, trilingual data-ru/en/ua attributes, interactive modals
+├── assets/
+│   ├── style.css       # Design system (sage, saffron, warm linen), 3D transforms, responsive rules
+│   ├── script.js       # Language switcher, Dosha quiz engine, recipe filters, clipboard protection
+│   └── images/         # Web-optimized editorial spreads, dish photos, and author portraits
+├── robots.txt          # Staging search indexing guard
+└── .github/workflows/  # Automated GitHub Pages deployment from main
 ```
 
----
-
-## 🚀 Как запустить для демонстрации Рупавати
-
-### Вариант 1: В один клик (Windows)
-Просто дважды кликните по файлу **`start_preview.bat`** в папке `G:\11 Rupavati site`.
-Он запустит локальный HTTP-сервер на порту 3000 и сам откроет браузер по адресу:  
-👉 **`http://localhost:3000`**
-
-### Вариант 2: Прямое открытие файла
-Дважды кликните по **`index.html`** — он откроется в любом браузере (Chrome, Edge, Яндекс, Safari).
+### Engineering Guardrails
+1. Keep the zero-build Vanilla stack (`HTML` + `CSS` + `JS`).
+2. Maintain the warm Ayurvedic palette (`--color-sage-dark`, `--color-saffron`, `--color-cream-bg`).
+3. Use crisp inline SVG icons instead of Unicode emojis in markup.
+4. Store local working drafts, media exports, and pre-release notes strictly in `_internal/` (excluded via `.gitignore`).
 
 ---
 
-## 🌐 Варианты бесплатной публикации в интернете (1–2 минуты)
+## Product Evolution Strategy
 
-Сайт полностью автономен и не требует серверов или баз данных на старте. Его можно опубликовать бесплатно:
-
-1. **GitHub Pages:**
-   - Создать бесплатный репозиторий `rupavati-preview-7x9k2m` на GitHub.
-   - Загрузить файлы проекта.
-   - В настройках репозитория включить *Settings -> Pages -> Deploy from main branch*.
-   - Сайт будет доступен по адресу `username.github.io/rupavati-preview-7x9k2m` или на персональном домене `rupavati.ru`!
-
-2. **Cloudflare Pages / Vercel / Netlify:**
-   - Перетащить папку с сайтом мышкой в окно сервиса (Drag & Drop).
-   - Получить моментальный бесплатный HTTPS-домен и неограниченный быстрый CDN по всему миру.
+1. **Foundation (Current Stage):** Authoritative digital home for the cookbook, interactive Dosha discovery, recipe previews, and direct reader inquiries.
+2. **Daily Engagement:** Lightweight dynamic modules based on Vedic rhythms, daily recipe discovery from the culinary archive, and short voice notes from the author.
+3. **Educational Ecosystem:** Gradual expansion from a single-book showcase into structured seasonal courses on spices and herbalism, supported by automated international checkout and student onboarding.
 
 ---
 
-## 💳 Следующие шаги интеграции (Апсейл и развитие)
+## Author & Web Architecture
 
-1. **Подключение Telegram-бота для выдачи:**
-   - При заполнении бесплатного лид-магнита бот автоматически присылает мини-гид в Telegram и предлагает подписаться на канал Рупавати.
-2. **Подключение онлайн-оплаты:**
-   - Прием платежей по Европе и миру: PayPal, Stripe, европейские банковские карты (EUR, USD).
-   - Прием платежей по Украине: Monobank, LiqPay, ПриватБанк (UAH, Apple Pay, Google Pay).
-   - Донаты и благотворительность (Дана).
-   - Автоматическая отправка ссылки на скачивание полного PDF (114 страниц) сразу после успешной транзакции.
-3. **Запуск платного Клуба подписки:**
-   - Подключение рекуррентных платежей (ежемесячная подписка).
+Designed, photographed, and engineered by **Ivan Kozyrev** (Web Architecture & Visual Production).
