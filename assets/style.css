@@ -210,6 +210,53 @@ img {
   transform: translateY(-2px);
 }
 
+/* STAGING / UNDER CONSTRUCTION RIBBON */
+.staging-ribbon {
+  background: repeating-linear-gradient(
+    -45deg,
+    #F5B800 0,
+    #F5B800 14px,
+    #1C1C1A 14px,
+    #1C1C1A 28px
+  );
+  padding: 6px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 2px solid #1C1C1A;
+  position: relative;
+  z-index: 102;
+}
+
+.staging-ribbon-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #1C1C1A;
+  color: #FFD447;
+  border: 1.5px solid #F5B800;
+  padding: 4px 16px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+  text-align: center;
+  line-height: 1.3;
+}
+
+@media (max-width: 480px) {
+  .staging-ribbon {
+    padding: 5px 10px;
+  }
+  .staging-ribbon-badge {
+    font-size: 10.5px;
+    padding: 4px 10px;
+    letter-spacing: 0.4px;
+  }
+}
+
 /* TOP ANNOUNCEMENT */
 .top-announcement {
   background: linear-gradient(90deg, #374A32, #4E6547);
